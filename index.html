@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love - SSC Warrior 💕</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pinky: '#FFB6C1',
+                        softpink: '#FFE4E1',
+                        babyblue: '#E0F7FA',
+                        goldy: '#FFD700'
+                    },
+                    fontFamily: {
+                        bubbly: ['Comic Neue', 'cursive']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #FFB6C1 0%, #FFE4E1 50%, #E0F7FA 100%); animation: gradientShift 10s ease infinite; }
+        @keyframes gradientShift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+        .hero { background: linear-gradient(45deg, rgba(255,182,193,0.9), rgba(255,228,225,0.9)); }
+        .heart-float { animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+        .game-section { background: rgba(255,255,255,0.9); backdrop-filter: blur(10px); }
+        .btn-cute { background: linear-gradient(45deg, #FFB6C1, #FF69B4); transition: all 0.3s ease; }
+        .btn-cute:hover { transform: scale(1.05); box-shadow: 0 10px 20px rgba(255,105,180,0.4); }
+        .photo-grid img { transition: transform 0.3s ease, box-shadow 0.3s ease; border-radius: 20px; }
+        .photo-grid img:hover { transform: scale(1.05); box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+        .message-box { background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border-radius: 30px; box-shadow: 0 20px 60px rgba(0,0,0,0.1); }
+        .bubbly-text { font-family: 'Comic Neue', cursive; }
+        canvas { border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body class="min-h-screen text-gray-800 overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold bubbly-text text-pink-500">For My Baby 💖</h1>
+            <ul class="flex space-x-6">
+                <li><a href="#home" class="btn-cute text-white px-4 py-2 rounded-full text-sm font-semibold">Home ❤️</a></li>
+                <li><a href="#messages" class="btn-cute text-white px-4 py-2 rounded-full text-sm font-semibold">Messages</a></li>
+                <li><a href="#photos" class="btn-cute text-white px-4 py-2 rounded-full text-sm font-semibold">Photos 🥰</a></li>
+                <li><a href="#games" class="btn-cute text-white px-4 py-2 rounded-full text-sm font-semibold">Games 🎮</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero min-h-screen flex items-center justify-center px-4 pt-20">
+        <div class="text-center max-w-4xl mx-auto">
+            <div class="heart-float mb-8">
+                <svg class="w-32 h-32 mx-auto text-red-400" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold bubbly-text bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent mb-8">You're My Everything!</h1>
+            <p class="text-xl md:text-2xl text-gray-700 mb-12 font-semibold">Babe, SSC Boards? You've got this. I'm with you 24/7. Let's crush it together! 💪❤️</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#messages" class="btn-cute text-white px-8 py-4 rounded-full text-lg font-bold">Read My Heart 💌</a>
+                <a href="#games" class="bg-white/80 hover:bg-white text-pink-500 px-8 py-4 rounded-full text-lg font-bold border-2 border-pink-300 hover:shadow-lg transition-all">Play Games To Relax 🎉</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Messages Section -->
+    <section id="messages" class="py-24 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-6xl font-bold bubbly-text text-pink-500 mb-8">Real Talk From Me To You ❤️</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">No fake stuff, just me being real. I know it's hard, but you're tougher.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="message-box p-10 md:p-16">
+                <h3 class="text-3xl font-bold bubbly-text text-pink-500 mb-8">Hey Baby, Listen Up...</h3>
+                <p class="text-lg leading-relaxed text-gray-700 mb-6">Okay babe, I know SSC boards are right around the corner and it's got you stressed out big time. You're up late studying, flipping through those books, memorizing formulas, history dates, science diagrams, all that stuff that feels like it's piling up on your shoulders like a mountain. But here's the real deal from me: you're not just some girl studying for exams, you're my absolute rock, the smartest, strongest person I know. I've seen you grind through tough chapters, push past when you wanna quit, and come out shining every single time. Remember that time last year when you had that mock test and you were panicking but still scored top? That's you, babe. That's the fire inside you. I'm not saying it's gonna be easy – boards are brutal, long papers, tricky questions, time pressure that makes your heart race – but you're built for this. You've got the brains, the discipline, the heart. And me? I'm right here, every single day, cheering you on louder than anyone. When you're tired, text me, call me, I'll hype you up. When you doubt yourself, remember I believe in you more than you believe in yourself right now. Study smart, take those short breaks, eat good, sleep a bit, and know that no matter what score comes, you're already a winner to me. But we both know you're gonna smash it, get those 95+ marks, make everyone proud, especially me. I love watching you succeed, it turns me on how badass you are. Keep going, one page at a time, one question at a time. You've got this, my love. I'm with you till the end and beyond.</p>
+            </div>
+            <div class="message-box p-10 md:p-16">
+                <h3 class="text-3xl font-bold bubbly-text text-purple-500 mb-8">Why You're Gonna Crush SSC</h3>
+                <p class="text-lg leading-relaxed text-gray-700 mb-6">Real talk, no sugarcoating: exams suck sometimes, they test not just knowledge but your mental strength, your focus under pressure, your ability to stay calm when everything's on the line. But babe, you've been training for this your whole life. All those school tests, those late nights, those group studies where you carried the team – it's all leading here. I see how you break down complex math problems into simple steps, how you recite biology chapters like poetry, how geography maps are etched in your brain. You're not cramming blindly; you're understanding, connecting dots, building that solid foundation. And when doubt creeps in – because it will, it's normal – think of me sitting next to you, hand on your shoulder, saying "Babe, you're killing it." I'm not just words; I'm action. I'll make you your favorite snacks during study sessions, play your pump-up playlist, even quiz you myself if you want. Post-exam? We're celebrating big, ice cream dates, movies, whatever you crave. But focus now: prioritize high-weightage topics, practice past papers timed, revise weak areas daily. Your hard work isn't gonna waste. You're not alone in this; family's behind you, friends too, but me? I'm your number one fan, your partner in crime, your forever support. I love you for who you are, exams or no exams, but damn, I can't wait to see you shine. Keep pushing, stay consistent, breathe deep, and own those boards. You've got the power, my queen. Let's do this together.</p>
+            </div>
+            <div class="message-box p-10 md:p-16 md:col-span-2">
+                <h3 class="text-3xl font-bold bubbly-text text-pink-500 mb-8">One More Thing, From The Heart...</h3>
+                <p class="text-lg leading-relaxed text-gray-700">Babe, sometimes I think about how lucky I am to have you. You're not just my girlfriend; you're my best friend, my motivation, my everything. SSC is just one chapter in your epic story – med school, career, us building a life – it's all waiting. But right now, it's boards time, so lock in. I know the syllabus is massive: Physics with its optics and electricity, Chemistry reactions and equations, Maths calculus and geometry, English essays and grammar, all subjects demanding perfection. But you're methodical, you're dedicated. Track your progress daily, reward small wins, visualize that hall ticket in hand, pen flying across the answer sheet. When fatigue hits, step away, play a game here (I made tons for you), stretch, hydrate, come back stronger. I'm proud of every hour you put in, every sacrifice. No drama, just facts: you're capable, you're prepared, you're unstoppable. I love you deeply, passionately, endlessly. Win or learn, but you'll win. Text me anytime. I'm here. Forever yours. 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photos Section -->
+    <section id="photos" class="py-24 px-4 bg-white/50">
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-6xl font-bold bubbly-text text-pink-500 mb-8">My Beautiful Girl 🥰</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">These pics remind me why I fight for you every day. So cute, so strong!</p>
+        </div>
+        <div class="photo-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-6xl mx-auto px-4">
+            <img src="https://i.postimg.cc/50dmqRq0/Whats-App-Image-2026-02-319-at-10-30-57-PM.jpg" alt="My love 1" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/MKKmDRRq/Whats-App-Image-2026-03-13-at-8-37-55-PM.jpg" alt="My love 2" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/Wp77gSDD/Whats-App-Image-2026-03-13-at-8-37-55-PM-1.jpg" alt="My love 3" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/J445qJJG/Whats-App-Image-2026-03-13-at-8-37-56-PM.jpg" alt="My love 4" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/BQQBgDDn/Whats-App-Image-2026-03-13-at-8-37-56-PM-1.jpg" alt="My love 5" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/3rZZm9yk/Whats-App-Image-2026-03-13-at-8-37-56-PM-2.jpg" alt="My love 6" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/FssVZccz/Whats-App-Image-2026-03-13-at-8-37-56-PM-3.jpg" alt="My love 7" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/SNNfr88G/Whats-App-Image-2026-03-13-at-8-37-57-PM.jpg" alt="My love 8" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/MKKmDRRf/Whats-App-Image-2026-03-13-at-8-37-57-PM-1.jpg" alt="My love 9" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/RVVLRffc/Whats-App-Image-2026-03-13-at-8-37-57-PM-2.jpg" alt="My love 10" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/VLLWRMMR/Whats-App-Image-2026-03-13-at-8-37-58-PM.jpg" alt="My love 11" class="w-full h-64 object-cover">
+            <img src="https://i.postimg.cc/TYYJ9mmq/Whats-App-Image-2026-03-13-at-8-37-58-PM-1.jpg" alt="My love 12" class="w-full h-64 object-cover">
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="py-24 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-6xl font-bold bubbly-text text-pink-500 mb-8">Games To Clear Your Mind 🎮💕</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-12">Take breaks, play these simple games I made just for you. Relax, have fun, then back to studying!</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Tic-Tac-Toe -->
+            <div class="game-section p-6 rounded-3xl text-center">
+                <h3 class="text-2xl font-bold bubbly-text text-pink-500 mb-6">Tic-Tac-Toe ❤️</h3>
+                <canvas id="tttCanvas" width="300" height="300" class="mx-auto mb-4"></canvas>
+                <button onclick="startTTT()" class="btn-cute text-white px-6 py-2 rounded-full text-sm font-semibold mr-2">New Game</button>
+                <span id="tttStatus" class="text-lg font-semibold"></span>
+            </div>
+
+            <!-- Memory Match -->
+            <div class="game-section p-6 rounded-3xl text-center">
+                <h3 class="text-2xl font-bold bubbly-text text-purple-500 mb-6">Memory Hearts 🥰</h3>
+                <div id="memoryBoard" class="grid grid-cols-4 gap-2 mx-auto mb-4" style="max-width: 300px;"></div>
+                <button onclick="startMemory()" class="btn-cute text-white px-6 py-2 rounded-full text-sm font-semibold mr-2">New Game</button>
+                <span id="memoryStatus" class="text-lg font-semibold"></span>
+            </div>
+
+            <!-- Whack-a-Mole -->
+            <div class="game-section p-6 rounded-3xl text-center">
+                <h3 class="text-2xl font-bold bubbly-text text-yellow-500 mb-6">Whack Hearts! 💥</h3>
+                <canvas id="moleCanvas" width="300" height="400" class="mx-auto mb-4"></canvas>
+                <button onclick="startMole()" class="btn-cute text-white px-6 py-2 rounded-full text-sm font-semibold mr-2">Start</button>
+                <span id="moleScore" class="text-lg font-semibold">Score: 0</span>
+            </div>
+
+            <!-- Snake Game -->
+            <div class="game-section p-6 rounded-3xl text-center">
+                <h3 class="text-2xl font-bold bubbly-text text-green-500 mb-6">Snake Eat Hearts 🐍</h3>
+                <canvas id="snakeCanvas" width="300" height="300" class="mx-auto mb-4"></canvas>
+                <button onclick="startSnake()" class="btn-cute text-white px-6 py-2 rounded-full text-sm font-semibold mr-2">New Game</button>
+                <span id="snakeScore" class="text-lg font-semibold">Score: 0</span>
+            </div>
+
+            <!-- Simple Quiz -->
+            <div class="game-section p-6 rounded-3xl text-center">
+                <h3 class="text-2xl font-bold bubbly-text text-blue-500 mb-6">Motivation Quiz ❓</h3>
+                <div id="quizContent" class="mb-4 space-y-4"></div>
+                <button onclick="startQuiz()" class="btn-cute text-white px-6 py-2 rounded-full text-sm font-semibold">Start Quiz</button>
+                <span id="quizScore" class="text-lg font-semibold">Score: 0/0</span>
+            </div>
+
+            <!-- Flappy Heart -->
+            <div class="game-section p-6 rounded-3xl text-center">
+                <h3 class="text-2xl font-bold bubbly-text text-red-500 mb-6">Flappy Heart 💖</h3>
+                <canvas id="flappyCanvas" width="300" height="400" class="mx-auto mb-4"></canvas>
+                <button onclick="startFlappy()" class="btn-cute text-white px-6 py-2 rounded-full text-sm font-semibold mr-2">Start</button>
+                <span id="flappyScore" class="text-lg font-semibold">Score: 0</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-center bg-white/80 backdrop-blur-md mt-24">
+        <p class="text-2xl bubbly-text text-pink-500 font-bold mb-4">I Love You More Than Words, Babe. You've Got This! 💕</p>
+        <p class="text-lg text-gray-600">Made with all my love for my SSC champ. Study hard, play hard, win big. 😘</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Tic-Tac-Toe
+        const tttCanvas = document.getElementById('tttCanvas');
+        const tttCtx = tttCanvas.getContext('2d');
+        let tttBoard = Array(9).fill(null);
+        let tttPlayer = 'X';
+        let tttStatus = document.getElementById('tttStatus');
+        function drawTTT() {
+            tttCtx.clearRect(0, 0, 300, 300);
+            tttCtx.strokeStyle = '#FFB6C1';
+            tttCtx.lineWidth = 5;
+            for (let i = 1; i < 3; i++) {
+                tttCtx.beginPath(); tttCtx.moveTo(i*100, 0); tttCtx.lineTo(i*100, 300); tttCtx.stroke();
+                tttCtx.beginPath(); tttCtx.moveTo(0, i*100); tttCtx.lineTo(300, i*100); tttCtx.stroke();
+            }
+            tttBoard.forEach((cell, i) => {
+                if (cell) {
+                    tttCtx.font = '80px Arial';
+                    tttCtx.textAlign = 'center';
+                    tttCtx.fillText(cell, (i%3)*100 + 50, Math.floor(i/3)*100 + 90);
+                }
+            });
+        }
+        function checkWin(board) {
+            const wins = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+            return wins.some(combo => combo.every(i => board[i] === board[combo[0]] && board[i]));
+        }
+        tttCanvas.addEventListener('click', (e) => {
+            const rect = tttCanvas.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            const i = Math.floor(x/100) + Math.floor(y/100)*3;
+            if (!tttBoard[i] && !checkWin(tttBoard)) {
+                tttBoard[i] = tttPlayer;
+                tttPlayer = tttPlayer === 'X' ? 'O' : 'X';
+                drawTTT();
+                if (checkWin(tttBoard)) tttStatus.textContent = `Player ${tttBoard[0]} Wins!`;
+                else if (!tttBoard.includes(null)) tttStatus.textContent = 'Draw!';
+                else tttStatus.textContent = `Your turn: ${tttPlayer}`;
+            }
+        });
+        function startTTT() {
+            tttBoard = Array(9).fill(null);
+            tttPlayer = 'X';
+            tttStatus.textContent = "Your turn: X";
+            drawTTT();
+        }
+        startTTT();
+
+        // Memory Match
+        const memoryBoard = document.getElementById('memoryBoard');
+        const memoryStatus = document.getElementById('memoryStatus');
+        let memoryCards = [], memoryFlipped = [], memoryMatched = 0;
+        function initMemory() {
+            const hearts = ['❤️','❤️','🥰','🥰','💕','💕','😘','😘'];
+            memoryCards = [...hearts, ...hearts].sort(() => Math.random() - 0.5);
+            memoryBoard.innerHTML = '';
+            memoryCards.forEach((_, i) => {
+                const div = document.createElement('div');
+                div.className = 'w-20 h-20 bg-pink-300 rounded-xl flex items-center justify-center text-2xl font-bold cursor-pointer hover:bg-pink-200 transition-all';
+                div.dataset.index = i;
+                div.addEventListener('click', flipMemory);
+                memoryBoard.appendChild(div);
+            });
+            memoryFlipped = [];
+            memoryMatched = 0;
+            memoryStatus.textContent = 'Find matches!';
+        }
+        function flipMemory(e) {
+            if (memoryFlipped.length < 2 && !e.target.classList.contains('matched')) {
+                e.target.textContent = memoryCards[e.target.dataset.index];
+                e.target.classList.add('flipped');
+                memoryFlipped.push(e.target);
+                if (memoryFlipped.length === 2) {
+                    setTimeout(() => {
+                        if (memoryFlipped[0].textContent === memoryFlipped[1].textContent) {
+                            memoryFlipped.forEach(card => card.classList.add('matched', 'bg-green-200'));
+                            memoryMatched += 2;
+                            if (memoryMatched === 16) memoryStatus.textContent = 'You Win! 🎉';
+                        } else {
+                            memoryFlipped.forEach(card => {
+                                card.textContent = '?';
+                                card.classList.remove('flipped');
+                            });
+                        }
+                        memoryFlipped = [];
+                    }, 1000);
+                }
+            }
+        }
+        function startMemory() { initMemory(); }
+        initMemory();
+
+        // Whack-a-Mole
+        const moleCanvas = document.getElementById('moleCanvas');
+        const moleCtx = moleCanvas.getContext('2d');
+        let moleScoreEl = document.getElementById('moleScore');
+        let moleScore = 0;
+        let moleGameRunning = false;
+        let molePos = {x: 150, y: 350, showing: false};
+        function drawMole() {
+            moleCtx.clearRect(0, 0, 300, 400);
+            // Holes
+            moleCtx.fillStyle = '#8B4513';
+            for (let i = 0; i < 6; i++) {
+                moleCtx.beginPath();
+                moleCtx.arc(50 + (i%3)*100, 50 + Math.floor(i/3)*100, 40, 0, Math.PI*2);
+                moleCtx.fill();
+            }
+            if (molePos.showing) {
+                moleCtx.fillStyle = '#FF69B4';
+                moleCtx.beginPath();
+                moleCtx.arc(molePos.x, molePos.y, 30, 0, Math.PI*2);
+                moleCtx.fill();
+                moleCtx.fillStyle = 'white';
+                moleCtx.font = '20px Arial';
+                moleCtx.textAlign = 'center';
+                moleCtx.fillText('❤️', molePos.x, molePos.y + 8);
+            }
+        }
+        function startMoleInterval() {
+            setInterval(() => {
+                if (Math.random() < 0.7) {
+                    molePos.x = 65 + Math.floor(Math.random()*3)*100;
+                    molePos.y = 65 + Math.floor(Math.random()*3)*100;
+                    molePos.showing = true;
+                    setTimeout(() => { molePos.showing = false; drawMole(); }, 800);
+                }
+                drawMole();
+            }, 1000);
+        }
+        moleCanvas.addEventListener('click', (e) => {
+            const rect = moleCanvas.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            if (molePos.showing && Math.hypot(x - molePos.x, y - molePos.y) < 40) {
+                moleScore++;
+                moleScoreEl.textContent = `Score: ${moleScore}`;
+                molePos.showing = false;
+            }
+        });
+        function startMole() {
+            moleScore = 0;
+            moleScoreEl.textContent = 'Score: 0';
+            drawMole();
+            startMoleInterval();
+        }
+
+        // Snake Game
+        const snakeCanvas = document.getElementById('snakeCanvas');
+        const snakeCtx = snakeCanvas.getContext('2d');
+        let snakeScoreEl = document.getElementById('snakeScore');
+        let snake = [{x: 150, y: 150}];
+        let dx = 10, dy = 0;
+        let food = {x: Math.floor(Math.random()*30)*10, y: Math.floor(Math.random()*30)*10};
+        let snakeScore = 0;
+        function drawSnake() {
+            snakeCtx.clearRect(0, 0, 300, 300);
+            snakeCtx.fillStyle = '#FF69B4';
+            snake.forEach(part => {
+                snakeCtx.fillRect(part.x, part.y, 10, 10);
+            });
+            snakeCtx.fillStyle = '#FFD700';
+            snakeCtx.fillRect(food.x, food.y, 10, 10);
+        }
+        function updateSnake() {
+            const head = {x: snake[0].x + dx, y: snake[0].y + dy};
+            snake.unshift(head);
+            if (head.x === food.x && head.y === food.y) {
+                snakeScore++;
+                snakeScoreEl.textContent = `Score: ${snakeScore}`;
+                food = {x: Math.floor(Math.random()*30)*10, y: Math.floor(Math.random()*30)*10};
+            } else {
+                snake.pop();
+            }
+            if (head.x < 0 || head.x >= 300 || head.y < 0 || head.y >= 300 || snake.slice(1).some(part => part.x === head.x && part.y === head.y)) {
+                snake = [{x: 150, y: 150}];
+                dx = 10; dy = 0;
+                snakeScore = 0;
+                snakeScoreEl.textContent = 'Score: 0';
+            }
+            drawSnake();
+        }
+        setInterval(updateSnake, 150);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowUp' && dy === 0) { dx = 0; dy = -10; }
+            if (e.key === 'ArrowDown' && dy === 0) { dx = 0; dy = 10; }
+            if (e.key === 'ArrowLeft' && dx === 0) { dx = -10; dy = 0; }
+            if (e.key === 'ArrowRight' && dx === 0) { dx = 10; dy = 0; }
+        });
+        function startSnake() {
+            snake = [{x: 150, y: 150}];
+            dx = 10; dy = 0;
+            snakeScore = 0;
+            snakeScoreEl.textContent = 'Score: 0';
+            food = {x: Math.floor(Math.random()*30)*10, y: Math.floor(Math.random()*30)*10};
+            drawSnake();
+        }
+        drawSnake();
+
+        // Quiz
+        const quizContent = document.getElementById('quizContent');
+        const quizScoreEl = document.getElementById('quizScore');
+        const quizQuestions = [
+            {q: "You're gonna ace SSC!", a: "Yes!"},
+            {q: "Take breaks to stay sharp?", a: "Absolutely!"},
+            {q: "I'm always with you?", a: "Forever!"},
+            {q: "Study smart, not hard?", a: "Yes babe!"},
+            {q: "You love these games?", a: "Yesss 💕"}
+        ];
+        let quizCurrent = 0, quizCorrect = 0;
+        function startQuiz() {
+            quizCurrent = 0;
+            quizCorrect = 0;
+            quizScoreEl.textContent = 'Score: 0/5';
+            showQuizQuestion();
+        }
+        function showQuizQuestion() {
+            if (quizCurrent >= quizQuestions.length) {
+                quizContent.innerHTML = `<p class="text-2xl">Quiz Done! Final: ${quizCorrect}/5 🎉</p>`;
+                return;
+            }
+            quizContent.innerHTML = `
+                <p class="text-xl mb-4">${quizQuestions[quizCurrent].q}</p>
+                <button onclick="checkQuiz('Yes!')" class="btn-cute text-white px-4 py-2 rounded-full mr-2">Yes!</button>
+                <button onclick="checkQuiz('No')" class="bg-gray-300 px-4 py-2 rounded-full">No</button>
+            `;
+        }
+        function checkQuiz(ans) {
+            if (ans === quizQuestions[quizCurrent].a) quizCorrect++;
+            quizScoreEl.textContent = `Score: ${quizCorrect}/${quizCurrent+1}`;
+            quizCurrent++;
+            setTimeout(showQuizQuestion, 500);
+        }
+
+        // Flappy Heart
+        const flappyCanvas = document.getElementById('flappyCanvas');
+        const flappyCtx = flappyCanvas.getContext('2d');
+        let flappyScoreEl = document.getElementById('flappyScore');
+        let birdY = 200, birdVel = 0, pipes = [], flappyScore = 0, gravity = 0.5, jump = -10;
+        function drawFlappy() {
+            flappyCtx.clearRect(0, 0, 300, 400);
+            // Bird
+            flappyCtx.fillStyle = '#FF69B4';
+            flappyCtx.beginPath();
+            flappyCtx.arc(50, birdY, 20, 0, Math.PI*2);
+            flappyCtx.fill();
+            flappyCtx.fillStyle = 'white';
+            flappyCtx.fillText('💖', 45, birdY + 5);
+            // Pipes
+            pipes.forEach(pipe => {
+                flappyCtx.fillStyle = '#228B22';
+                flappyCtx.fillRect(pipe.x, 0, 50, pipe.top);
+                flappyCtx.fillRect(pipe.x, pipe.top + 150, 50, 400 - pipe.top - 150);
+                pipe.x -= 2;
+            });
+            if (pipes.length === 0 || pipes[pipes.length-1].x < 200) {
+                pipes.push({x: 300, top: 50 + Math.random()*200});
+            }
+            pipes = pipes.filter(pipe => pipe.x > -50);
+            flappyCtx.fillStyle = 'black';
+            flappyCtx.font = '30px Arial';
+            flappyCtx.textAlign = 'center';
+            flappyCtx.fillText(flappyScore, 150, 40);
+        }
+        function updateFlappy() {
+            birdVel += gravity;
+            birdY += birdVel;
+            if (birdY > 380 || birdY < 0) {
+                flappyScore = 0;
+                flappyScoreEl.textContent = 'Score: 0';
+                birdY = 200;
+                birdVel = 0;
+                pipes = [];
+            }
+            pipes.forEach(pipe => {
+                if (50 > pipe.x > 0 && (birdY < pipe.top || birdY > pipe.top + 150)) {
+                    flappyScore = 0;
+                    flappyScoreEl.textContent = 'Score: 0';
+                    birdY = 200;
+                    birdVel = 0;
+                    pipes = [];
+                }
+                if (pipe.x === 100) flappyScore++;
+            });
+            flappyScoreEl.textContent = `Score: ${flappyScore}`;
+            drawFlappy();
+        }
+        flappyCanvas.addEventListener('click', () => { birdVel = jump; });
+        setInterval(updateFlappy, 20);
+        function startFlappy() {
+            flappyScore = 0;
+            flappyScoreEl.textContent = 'Score: 0';
+            birdY = 200;
+            birdVel = 0;
+            pipes = [];
+        }
+        drawFlappy();
+    </script>
+</body>
+</html>
